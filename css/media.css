@@ -1,0 +1,271 @@
+/* ===== (PC -> Tablet까지) 768px 이후 ~ ===== */
+@media screen and (min-width: 768px) {
+  .mobile-menu-toggle {
+    display: none;
+  }
+  
+  #mobile-nav,
+  .menu-overlay {
+    display: none;
+  }
+}
+
+
+/* ===== 1200px 이하 ===== */
+@media screen and (max-width: 1200px) {
+  .footer-top {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    gap: 80px;
+  }
+
+  .footer-left {
+    gap: 40px;
+  }
+
+  .footer-info div {
+    display: flex;
+    justify-content: center;
+    gap: 36px;
+  }
+
+  .footer-right {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 52px;
+  }
+
+  .footer-bottom {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 40px;
+    margin-top: 60px;
+  }
+
+  .footer-logo {
+    margin: 0 auto;
+  }
+
+  .footer-reset {
+    display: none;
+  }
+
+  .footer-logo-1440 {
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
+
+
+  .footer-slogan {
+    text-align: center;
+  }
+
+  .sns {
+    justify-content: center;
+  }
+}
+
+
+/* ===== 1024px 이하 (태블릿) ===== */
+@media screen and (max-width: 1024px) and (min-width: 768px) {
+  .pc-nav {
+    display: none;
+  }
+
+  /* .topbar {
+    display: none;
+  } */
+
+  /* 가운데 로고 해제 */
+  .logo {
+        position: static;
+        transform: none;
+        left: auto;
+        top: auto;
+        margin-right: auto;
+        font-family: 'Juache';
+        font-weight: 500;
+  }
+
+  /* 오른쪽 아이콘 */
+  .nav-right{
+      margin-left: auto;
+  }
+  
+}
+
+
+
+/* ===== 768px 이하 (모바일 큰 화면) ===== */
+@media screen and (max-width: 768px) {
+  .pc-nav {
+    display: none;
+  }
+
+  #mobile-nav {
+    width: 100%;
+  }
+
+  #mobile-nav header {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    height: 80px;
+    padding-right: 20px;
+  }
+
+  #mobile-nav #close {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    z-index: 1000;
+    padding: 0;
+  }
+
+  #mobile-nav #close img{
+    width: 24px;
+    height: 24px;
+    display: block;
+  }
+
+  /* 가운데 로고 해제 */
+    .logo{
+        position: static;
+        transform: none;
+        left: auto;
+        top: auto;
+        margin-right: auto;
+        font-family: 'Juache';
+        font-weight: 500;
+    }
+
+    /* 오른쪽 아이콘 */
+    .nav-right{
+        margin-left: auto;
+    }
+
+    /* 햄버거 표시 */
+    .mobile-menu-toggle{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border: none;
+        background: none;
+    }
+
+  .topbar {
+    display: none;
+  }
+
+  .footer-logo-1440 {
+    display: none;
+  }
+
+  .footer-logo-768 {
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
+  
+  .footer-slogan p {
+    font-size: 24px ;
+  }
+}
+
+
+
+
+/* ===== 480px 이하 (모바일) ===== */
+@media screen and (max-width: 480px) {
+  #mobile-nav {
+    width: 100%;
+  }
+
+  #mobile-nav header {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    height: 80px;
+    padding-right: 20px;
+  }
+
+  #mobile-nav #close {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    z-index: 1000;
+    padding: 0;
+  }
+
+  #mobile-nav #close img{
+    width: 24px;
+    height: 24px;
+    display: block;
+  }
+
+  /* 가운데 로고 해제 */
+    .logo{
+        position: static;
+        transform: none;
+        left: auto;
+        top: auto;
+        margin-right: auto;
+        font-family: 'Juache';
+        font-weight: 500;
+    }
+
+    /* 오른쪽 아이콘 */
+    .nav-right{
+        margin-left: auto;
+    }
+
+    /* 햄버거 표시 */
+    .mobile-menu-toggle{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border: none;
+        background: none;
+    }
+
+
+  .story-wrap {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .story-box,
+  .impact-box {
+    width: 100%;
+  }
+
+  .footer-info {
+    font-size: 11px;
+  }
+
+  .footer-link a {
+    font-size: 10px;
+  }
+
+  .business {
+    font-size: 11px;
+  }
+
+  .cs strong {
+    font-size: 18px;
+  }
+
+  .cs p {
+    font-size: 11px;
+  }
+}

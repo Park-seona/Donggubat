@@ -1,0 +1,342 @@
+/* === Best seller === */
+.bestSwiper-wrap {
+  width: 100%;
+  position: relative;
+  padding-top: 156px;
+}
+
+/* 스크롤바 위치 */
+.swiper-scrollbar {
+  position: absolute;
+  left: 0;
+  bottom: 0; 
+  margin-top: 20px;
+  width: 260px;
+  height: 4px;
+  background: #eee;
+}
+
+.swiper-scrollbar-drag {
+  background: #79766B !important;
+}
+
+.mainSwiper {
+  padding: 0 20px;
+  position: relative;
+}
+
+.mainSwiper .swiper-pagination-bullet {
+    background-color: rgba(255, 255, 255, 0.4) !important;
+    opacity: 1;
+}
+
+.mainSwiper .swiper-pagination-bullet-active{
+    background:#fff !important;
+}
+
+
+.mainSwiper .swiper-button-prev::after,
+.mainSwiper .swiper-button-next::after{
+    font-size: 32px; 
+}
+
+.mainSwiper .swiper-button-prev::after,
+.mainSwiper .swiper-button-next::after{
+    display: none !important;
+    content: "" !important;
+}
+
+.mainSwiper .swiper-button-prev,
+.mainSwiper .swiper-button-next{
+    width: 64px;
+    height: 64px;
+}
+
+.mainSwiper .swiper-button-prev img,
+.mainSwiper .swiper-button-next img{
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.swiper-custom-pagination{
+    position: absolute;
+    left: 50%;
+    bottom: 30px;
+
+    transform: translateX(-50%);
+
+    z-index: 20;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;;
+}
+
+.current,
+.total{
+    font-size: 16px;
+    font-weight: 600;
+    color: #fff;
+}
+
+.progress{
+    width: 120px;
+    height: 2px;
+    background:rgba(255,255,255,.4);
+    position:relative;
+}
+
+.progress-fill{
+    position: absolute;
+    left: 0;
+    top: 0;
+
+    width: 0;
+    height: 100%;
+
+    background: #fff;
+    transition: .4s ease;
+}
+
+/* === Best seller === */
+
+.bestSwiper{
+  width: 100%;
+  padding: 40px 0;
+  position: relative;
+  margin-bottom: 77px;
+}
+
+.swiper-scrollbar{
+  position: static !important;
+  margin-top: 24px;
+  width: 30% !important;
+  margin: 0 auto;
+  background: #EDEAE1 !important;
+}
+
+.swiper-scrollbar-drag {
+  background: #79766B !important;
+}
+
+
+
+
+.slide-box {
+  width: 100%;
+  max-width: 400px;
+  height: 500px; 
+  background: #FBF5E1;
+  border-radius: 4px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+}
+
+/* BEST */
+.badge {
+  position: absolute;
+  left: 10px;
+  top: 16px;
+  background: #1E6B4C;
+  color: #fff;
+  font-size: 12px;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-family: 'Pretendard';
+  line-height: normal;
+  font-weight: 600;
+}
+
+/* 이미지 */
+.slide-box .img-box img {
+  width: 100%;
+  max-width: 334px;
+  margin: 40px auto 20px;
+  display: block;
+}
+
+/* 텍스트 */
+.text-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.title {
+  font-size: 14px;
+  color: #333;
+  margin-bottom: 10px;
+  font-family: 'Cafe24SurroundAir';
+}
+
+/* 가격 */
+.price {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  align-items: center;
+}
+
+.original {
+  text-decoration: line-through;
+  font-family: 'Pretendard';
+  font-weight: 300;
+  color: #999;
+}
+
+.sale {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.discount {
+  color: #FF6A3D;
+  font-weight: 600;
+}
+
+
+
+
+
+
+
+/* === New product === */
+.newSwiper {
+  width: 100%;
+  padding-top: 260px;
+}
+
+.newSwiper .swiper-slide {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.newSwiper .swiper-pagination {
+  position: static !important;
+  text-align: right;
+  color: #47453F !important;
+}
+
+
+
+/* 나머지 슬라이드 블러 처리 */
+/* .newSwiper .swiper-slide {
+    opacity: .4;
+    transform: scale(.85);
+    transition: .5s ease;
+}
+
+.newSwiper .swiper-slide-active {
+    opacity: 1;
+    transform: scale(1);
+}
+
+.newSwiper .swiper-slide .card{
+    filter: blur(4px);
+}
+
+.newSwiper .swiper-slide-active .card{
+    filter: blur(0);
+} */
+
+
+/* 기본 상태 */
+.newSwiper .swiper-slide {
+    filter: blur(6px);
+    opacity: 0.4;
+    transform: scale(0.9);
+    transition: all 0.4s ease;
+}
+
+.newSwiper .swiper-slide:hover {
+  cursor: pointer;
+}
+
+/* 가운데 슬라이드 */
+.newSwiper .swiper-slide-active {
+    filter: blur(0);
+    opacity: 1;
+    transform: scale(1);
+}
+
+/* 상품명/가격 기본 숨김 */
+.newSwiper .swiper-slide .text-box {
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(15px);
+    transition: all 0.4s ease;
+}
+
+/* 가운데 슬라이드일 때만 표시 */
+.newSwiper .swiper-slide-active .text-box {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+
+
+
+
+
+
+/* 카드 */
+
+.card {
+  position: relative;
+  width: 420px;
+  height: 560px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.card::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  transform: translateX(-50%);
+  width: 520px;
+  height: 560px;
+  /* background: #FCFAEF; */
+  border-radius: 50% 50% 0 0;
+  z-index: 0;
+}
+
+.card > * {
+  position: relative;
+  z-index: 1;
+}
+
+
+.card .img-box img {
+  /* position: absolute; */
+  display: block;
+  width: 100%;
+  max-width: 446px;
+}
+
+.card .text-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.card .text-box .price {
+  display: flex;
+  gap: 4px;
+}
+
+
+
+
+

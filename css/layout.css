@@ -1,0 +1,743 @@
+/* 1920px - 공통 CSS */
+.container {
+  max-width: 1800px;
+  width: 100%;
+  height: 100%;
+  margin: 0 auto;
+  padding: 60px 20px 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+/* === 공통 타이틀 + 여백 === */
+.section-header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+    text-align: center;
+    position: static;
+    /* margin: 80px auto 0; */
+}
+
+.section-title {
+    /* font-size: 32px; */
+    font-size: calc(var(--default-FZ)*2);
+    font-weight: 400;
+    font-family: 'Juache';
+    color: #161616;
+}
+
+/* ==== 햄버거 메뉴 ==== */
+#mobile-nav {
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: min(80%, 320px);
+  /* max-width: 280px; */
+  height: 100%;
+  background: #fff;
+
+  display: flex;
+  flex-direction: column;
+  /* padding: 24px; */
+  
+  transform: translateX(100%);
+  transition: transform 0.3s ease;
+
+  z-index: 1001;
+
+}
+
+/* 메뉴 open */
+body.menu_active #mobile-nav {
+  transform: translateX(0);
+}
+
+body.menu_active {
+  overflow: hidden;
+}
+
+/* 메뉴 리스트 */
+#mobile-nav nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+#mobile-nav nav li {
+  border-bottom: 1px solid #f0f0f0;
+}
+
+#mobile-nav nav ul li:hover {
+  background: #AFC63C;
+}
+
+#mobile-nav nav ul li:hover a {
+  color: #fff;
+}
+
+#mobile-nav nav a {
+  font-size: calc(var(--default-FZ)*1.25);
+  font-weight: 600;
+  color: #222;
+  text-decoration: none;
+  display: block;
+
+  transition: 0.2s;
+}
+
+/* 오버레이 */
+.menu-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+
+  background: var(--Blur, rgba(210, 210, 215, 0.45));
+  backdrop-filter: blur(3px);
+  
+  display: flex;
+  flex-direction: column;
+  padding: 24px;
+
+  opacity: 0;
+  visibility: hidden;
+
+  transition: 0.3s;
+
+  z-index: 1000;
+}
+
+/* 오버레이 - open */
+body.menu_active .menu-overlay {
+  opacity: 1;
+  visibility: visible;
+}
+
+
+/* hover 효과 */
+#mobile-nav nav a:hover {
+  color: #6C5CE7; /* 포인트 컬러 */
+}
+
+
+#mobile-nav nav {
+  flex: 1;
+}
+
+#mobile-nav nav ul li {
+  height: 80px;
+  display: flex;
+  align-items: center;
+  padding: 0 24px;
+  font-size: 21px;
+  font-weight: 500;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+#mobile-nav #close {
+  display: none;
+  background: none;
+  border: none;
+}
+
+
+/* header .mobile {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+header .mobile > img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+} */
+
+.mobile-logo {
+  display: none;
+}
+
+
+/* === Topbar === */
+.topbar {
+  width: 100%;
+  height: 40px;
+  background-color: #A4BE3F; /* 연두색 */
+  
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  position: relative;
+}
+
+/* 텍스트 */
+.topbar-text {
+  color: #fff;
+  font-size: 14px;
+}
+
+/* 닫기 버튼 */
+.topbar-close {
+  position: absolute;
+  right: 20px;
+
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+
+/* === HEADER === */
+.header {
+  width: 100%;
+  height: 80px;
+  border-bottom: 1px solid #eee;
+}
+
+/* #mobile-nav header {
+  position: relative;
+  height: 80px;
+} */
+
+
+/* =========================
+  HEADER
+========================= */
+
+.header-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  box-sizing: border-box;
+  padding: 0 20px;
+}
+
+/* =========================
+  LEFT MENU
+========================= */
+
+.nav-left {
+  display: flex;
+  align-items: center;
+}
+
+.gnb {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.gnb li a {
+  font-size: 13px;
+  font-weight: 400;
+  color: #161616;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.gnb li a:hover {
+  color: #AFC63C;
+}
+
+/* =========================
+  CENTER LOGO
+========================= */
+
+.logo {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  margin: 0;
+  transform: translate(-50%, -50%);
+  font-size: 25px;
+  font-weight: 800;
+  line-height: 1;
+  color: #111;
+}
+
+.logo a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* =========================
+   RIGHT ICONS
+========================= */
+
+.nav-right {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.nav-right a,
+.mobile-menu-toggle {
+  width: 22px;
+  height: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+/* PC에서는 햄버거 숨김 */
+.pc-nav {
+    display: block;
+}
+
+.mobile-menu-toggle {
+    display: none;
+}
+
+
+
+
+
+
+
+
+
+/* ====== 메인 배너 ====== */
+.main-banner,
+.mainSwiper{
+  height: calc(100vh - 160px);
+  overflow: hidden;
+}
+
+.mainSwiper .swiper-slide{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #bfeef1;
+}
+
+.mainSwiper .swiper-slide img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+
+/* ====== Best Seller ====== */
+.best-seller {
+  width: 100%;
+  min-height: 950px;
+  background-color: #FFFCF1;
+}
+
+/* 드래그 커서 */
+.best-cursor {
+    position: fixed;
+    width: 85px;
+    height: 85px;
+    border-radius: 50%;
+    background: rgb(0, 100, 72, 0.9);
+    backdrop-filter: blur(10px);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+
+    pointer-events: none;
+    z-index: 9999;
+
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(0.7);
+
+    transition:
+        opacity .3s ease,
+        transform .3s ease;
+}
+
+.best-cursor.active {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1);
+    color: #fff;
+}
+
+
+.slide-box{
+    position: relative;
+    overflow: hidden;
+}
+
+.slide-box::before{
+    content:"";
+    position:absolute;
+    inset:0;
+
+    opacity:0;
+    transition:.4s ease;
+
+    background-position:center;
+    background-size: cover;
+    background-repeat:no-repeat;
+}
+
+.slide-box:hover::before{
+    opacity:1;
+}
+
+.slide-box > *{
+    position: relative;
+    z-index: 2;
+}
+
+.slide-box:hover .img-box,
+.slide-box:hover .text-box,
+.slide-box:hover .badge{
+    opacity: 0;
+}
+
+.item01::before{
+    background-image:url("../image/slide-img-01-hover.png");
+}
+
+.item02::before{
+    background-image:url("../image/slide-img-02-hover.png");
+}
+
+.item03::before{
+    background-image:url("../image/slide-img-03-hover.png");
+}
+
+.item04::before{
+    background-image:url("../image/slide-img-04-hover.jpg");
+}
+
+.item05::before{
+    background-image:url("../image/slide-img-05-hover.png");
+}
+
+.item06::before{
+    background-image:url("../image/slide-img-06-hover.png");
+}
+
+.item07::before{
+    background-image:url("../image/slide-img-07-hover.png");
+}
+
+.item08::before{
+    background-image:url("../image/slide-img-08-hover.png");
+}
+
+.item09::before{
+    background-image:url("../image/slide-img-09-hover.png");
+}
+
+
+/* ====== New product ====== */
+.new-product {
+  width: 100%;
+  /* min-height: 950px; */
+  background-color: #FFF;
+  position: relative;
+}
+
+/* .new-product > .container {
+  padding: 0;
+} */
+
+
+.view-all {
+  position: absolute;
+  right: 58px;
+  color: #79766B;
+}
+
+
+
+.progress-line{
+    width: 100%;
+    height: 1px;
+    margin: 0 auto;
+    background: #C9C6BC;
+}
+
+.bg-circle {
+  width: 15px;
+  height: 15px;
+  background-color: #79766B;
+  border-radius: 50%;
+  margin: auto;
+  transform: translateY(-8px);
+  z-index: 1000;
+}
+
+.scroll-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.scroll-wrap span {
+  font-family: 'Cafe24SurroundAir';
+}
+
+
+
+
+/* ====== 동구밭 스토리 ====== */
+
+/* .our-wrap > .container {
+  padding: 0;
+} */
+
+.our-wrap {
+  width: 100%;
+  margin-top: 20px;
+}
+
+
+.story-wrap {
+  display: flex;
+}
+
+.story-wrap:hover {
+  cursor: pointer;
+}
+
+.story-box,
+.impact-box {
+  position: relative; 
+  width: 50%;
+  overflow: hidden;
+}
+
+.story-box img,
+.impact-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* 텍스트 영역 */
+.text {
+  position: absolute;
+  bottom: 100px;
+  left: 50%;
+  transform: translate(-50%, -50%); /* 정중앙 */
+  text-align: center;
+  color: #fff;
+}
+
+.text span {
+  display: block;
+  font-size: 28px;
+  font-weight: 500;
+  font-family: 'Juache';
+}
+
+.text p {
+  font-size: 14px;
+  margin-top: 8px;
+  font-family: 'Cafe24SurroundAir';
+}
+
+
+
+
+/* ====== Brand video ====== */
+.brand-video {
+  width: 100%;
+  height: 100vh;
+}
+
+.video-box {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.video-box iframe {
+  width: 100%;
+  height: 100%;
+}
+
+.video-box .text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: #fff;
+  text-align: center;
+}
+
+
+/* ====== FOOTER ====== */
+.footer {
+    padding: 40px 0;
+    background: #073f28;
+    color: #fff;
+}
+
+.footer-inner {
+    width: calc(100% - 120px);
+    margin: 0 auto;
+}
+
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+.footer-left {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+.company {
+    font-size: 24px;
+    font-family: 'Cafe24SurroundAir';
+    line-height: 0;
+}
+
+.company span {
+    font-size: 14px;
+    opacity: 0.5;
+    margin-left: 4px;
+}
+
+.footer-info {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    margin: 0;
+    font-size: 14px;
+}
+
+.footer-info div {
+    display: flex;
+    gap: 36px;
+}
+
+.footer-info dt {
+    width: 48px;
+    font-family: 'Cafe24SurroundAir';
+}
+
+.footer-info dd {
+    line-height: 1.6;
+    opacity: 0.5;
+    margin: 0;
+    text-align: left;
+}
+
+.business {
+    font-size: 14px;
+    font-family: 'Cafe24SurroundAir';
+}
+
+.business .value {
+    opacity: 0.5;
+    font-family: 'Pretendard', serif;
+    font-weight: 300;
+}
+
+.business span {
+    opacity: 0.84;
+}
+
+.footer-right {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 40px;
+    text-align: right;
+    width: fit-content;
+}
+
+.footer-link {
+    display: flex;
+    gap: 12px;
+    font-family: 'Cafe24SurroundAir';
+}
+
+.footer-link a {
+    font-size: 12px;
+    color: #fff;
+    text-decoration: none;
+}
+
+.footer-link span {
+  opacity: 0.5;
+}
+
+.cs strong {
+    display: block;
+    font-size: 24px;
+    margin-bottom: 20px;
+    font-family: 'Cafe24SurroundAir';
+}
+
+.cs p {
+    font-size: 14px;
+    line-height: 1.5;
+    opacity: 0.5;
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-top: 120px;
+}
+
+.footer-logo {
+    font-family: 'Cafe24SurroundAir';
+    line-height: 1.5;
+    margin: 0;
+}
+
+.footer-logo-1440,
+.footer-logo-768 {
+  display: none;
+}
+
+.footer-slogan {
+    text-align: right;
+}
+
+.sns {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+}
+
+.sns a {
+    color: #fff;
+    font-size: 24px;
+    text-decoration: none;
+}
+
+.footer-slogan p {
+    font-size: 32px;
+    font-weight: 400;
+    font-family: 'Cafe24SurroundAir';
+    line-height: 1.5;
+}
+
+

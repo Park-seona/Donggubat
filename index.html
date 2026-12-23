@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doggubat</title>
+    <link rel="stylesheet" href="css/style.css" type="text/css">
+    <link rel="stylesheet" href="css/layout.css" type="text/css">
+    <link rel="stylesheet" href="css/media.css" type="text/css">
+    <link rel="stylesheet" href="css/component.css" type="text/css">
+    <link rel="stylesheet" href="css/swiper.css" type="text/css">
+
+    <!-- swiper 불러오기 -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"/>
+</head>
+<body>
+    <div class="topbar">
+        <p class="topbar-text">이벤트 최대 10% OFF</p>
+        <button class="topbar-close">✕</button>
+    </div> 
+
+    <!-- <header class="header">
+    <div class="header-inner">
+    
+        <nav class="nav-left pc-nav">
+            <ul class="gnb">
+                <li><a href="#">Brand</a></li>
+                <li><a href="#">Shop</a></li>
+                <li><a href="#">Best</a></li>
+                <li><a href="#">Event</a></li>
+                <li><a href="#">Community</a></li>
+            </ul>
+        </nav>
+
+        <h1 class="logo">Donggubat</h1>
+        <h1 class="mb-logo">Donggubat</h1>
+
+
+        <div class="nav-right">
+            <a href="#">
+                <img src="image/icon-search.svg" alt="search icon">
+            </a>
+            <a href="#">
+                <img src="image/icon-login.svg" alt="login icon">
+            </a>
+            <a href="#">
+                <img src="image/icon-cart.svg" alt="cart icon">
+            </a>
+
+            <nav class="mobile">
+                <button class="mobile_menu_toggle">
+                    <img src="image/mobile_toggle_btn.svg" alt="mobile toggle button">
+                </button>
+
+                <h1 class="mobile-logo">
+                    Donggubat
+                </h1>
+            </nav>
+        </div>
+
+    </div>
+    </header> -->
+
+
+
+    <header class="header">
+        <div class="header-inner">
+
+          <!-- PC 왼쪽 메뉴 -->
+          <nav class="nav-left pc-nav" aria-label="주 메뉴">
+            <ul class="gnb">
+              <li><a href="#">Brand</a></li>
+              <li><a href="#">Shop</a></li>
+              <li><a href="#">Best</a></li>
+              <li><a href="#">Event</a></li>
+              <li><a href="#">Community</a></li>
+            </ul>
+          </nav>
+
+          <!-- 공통 로고 -->
+          <h1 class="logo">
+            <a href="#">Donggubat</a>
+          </h1>
+
+          <!-- 오른쪽 아이콘 -->
+          <div class="nav-right">
+            <a href="#" aria-label="검색">
+              <img src="image/icon-search.svg" alt="">
+            </a>
+
+            <a href="#" aria-label="로그인">
+              <img src="image/icon-login.svg" alt="">
+            </a>
+
+            <a href="#" aria-label="장바구니">
+              <img src="image/icon-cart.svg" alt="">
+            </a>
+
+            <!-- 모바일 햄버거 -->
+            <button
+               type="button"
+               class="mobile-menu-toggle"
+               aria-label="메뉴 열기"
+               aria-expanded="false"
+            >
+            <img src="image/mobile_toggle_btn.svg" alt="">
+            </button>
+        </div>
+
+        </div>
+    </header>
+
+
+
+
+    <!-- 모바일 메뉴 -->
+    <aside id="mobile-nav">
+        <header>
+            <button id="close">
+                <img src="image/mobile_menu_close.svg" alt="mobile menu close">
+            </button>
+        </header>
+        <nav>
+            <ul>
+                <li><a href="#">Brand</a></li>
+                <li><a href="#">Shop</a></li>
+                <li><a href="#">Best</a></li>
+                <li><a href="#">Event</a></li>
+                <li><a href="#">Community</a></li>
+            </ul>
+        </nav>
+    </aside>
+    <!-- 모바일 블러창 -->
+    <div class="menu-overlay"></div>
+
+
+    <!-- 메인 배너 -->
+    <main>
+        <section class="main-banner">
+            <div class="swiper mainSwiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <img src="image/main-bg-02.png" alt="main banner">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="image/main-bg-02.png" alt="main banner">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="image/main-bg-02.png" alt="main banner">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="image/main-bg-02.png" alt="main banner">
+                    </div>
+                </div>
+                <div class="swiper-button-prev">
+                    <img src="image/icon-arrow-left.svg" alt="prev">
+                </div>
+                <div class="swiper-button-next">
+                    <img src="image/icon-arrow-right.svg" alt="next">
+                </div>
+                <div class="swiper-custom-pagination">
+                    <span class="current">01</span>
+
+                    <div class="progress">
+                        <span class="progress-fill"></span>
+                    </div>
+
+                    <span class="total">04</span>
+                </div>
+            </div>
+            <!-- <figure>
+                <img src="image/main-bg-02.png" alt="main banner">
+            </figure> -->
+        </section>
+
+        <section class="best-seller">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Best Seller</h2>
+                </div>
+                <div class="bestSwiper-wrap">
+                    <div class="swiper bestSwiper">
+                        <div class="swiper-wrapper">
+                            <div class="swiper-slide">
+                                <div class="slide-box item01">
+                                    <!-- BEST 뱃지 -->
+                                    <span class="badge">BEST</span>
+    
+                                    <!-- 이미지 -->
+                                    <div class="img-box">
+                                        <img src="image/slide-img-01.png" alt="product">
+                                    </div>
+    
+                                    <!-- 텍스트 영역 -->
+                                    <div class="text-box">
+                                        <p class="title">올바른 샴푸바 중건성용</p>
+    
+                                    <div class="price">
+                                        <span class="original">9,500원</span>
+                                        <span class="sale">8,500원</span>
+                                        <span class="discount">10%</span>
+                                    </div>
+                                    </div>
+
+                                    
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="slide-box item02">
+                                    <!-- BEST 뱃지 -->
+                                    <span class="badge">BEST</span>
+    
+                                    <!-- 이미지 -->
+                                    <div class="img-box">
+                                        <img src="image/slide-img-02.png" alt="product">
+                                    </div>
+    
+                                    <!-- 텍스트 영역 -->
+                                    <div class="text-box">
+                                        <p class="title">올바른 린스바</p>
+    
+                                    <div class="price">
+                                        <span class="original">9,500원</span>
+                                        <span class="sale">8,550원</span>
+                                        <span class="discount">10%</span>
+                                    </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="slide-box item03">
+                                    <!-- BEST 뱃지 -->
+                                    <span class="badge">BEST</span>
+    
+                                    <!-- 이미지 -->
+                                    <div class="img-box">
+                                        <img src="image/slide-img-03.png" alt="product">
+                                    </div>
+    
+                                    <!-- 텍스트 영역 -->
+                                    <div class="text-box">
+                                        <p class="title">페이스 앤 바디바 레몬 그라스</p>
+    
+                                    <div class="price">
+                                        <span class="sale">11,000원</span>
+                                    </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="slide-box item04">
+                                    <!-- BEST 뱃지 -->
+                                    <span class="badge">BEST</span>
+    
+                                    <!-- 이미지 -->
+                                    <div class="img-box">
+                                        <img src="image/slide-img-04.png" alt="product">
+                                    </div>
+    
+                                    <!-- 텍스트 영역 -->
+                                    <div class="text-box">
+                                        <p class="title">가꿈비누 바질</p>
+    
+                                    <div class="price">
+                                        <span class="sale">5,000원</span>
+                                    </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="slide-box item05">
+                                    <!-- BEST 뱃지 -->
+                                    <span class="badge">BEST</span>
+    
+                                    <!-- 이미지 -->
+                                    <div class="img-box">
+                                        <img src="image/slide-img-05.png" alt="product">
+                                    </div>
+    
+                                    <!-- 텍스트 영역 -->
+                                    <div class="text-box">
+                                        <p class="title">설거지 워싱바 대용량 1kg</p>
+    
+                                    <div class="price">
+                                        <span class="original">28,000원</span>
+                                        <span class="sale">18,200원</span>
+                                        <span class="discount">35%</span>
+                                    </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="slide-box item06">
+                                    <!-- BEST 뱃지 -->
+                                    <span class="badge">BEST</span>
+    
+                                    <!-- 이미지 -->
+                                    <div class="img-box">
+                                        <img src="image/slide-img-06.png" alt="product">
+                                    </div>
+    
+                                    <!-- 텍스트 영역 -->
+                                    <div class="text-box">
+                                        <p class="title">트리트먼트바</p>
+    
+                                    <div class="price">
+                                        <span class="original">9,500원</span>
+                                        <span class="sale">8,070원</span>
+                                        <span class="discount">15%</span>
+                                    </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="slide-box item07">
+                                    <!-- BEST 뱃지 -->
+                                    <span class="badge">BEST</span>
+    
+                                    <!-- 이미지 -->
+                                    <div class="img-box">
+                                        <img src="image/slide-img-07.png" alt="product">
+                                    </div>
+    
+                                    <!-- 텍스트 영역 -->
+                                    <div class="text-box">
+                                        <p class="title">세안비누 콜라겐</p>
+    
+                                    <div class="price">
+                                        <span class="original">9,500원</span>
+                                        <span class="sale">8,550원</span>
+                                        <span class="discount">10%</span>
+                                    </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="slide-box item08">
+                                    <!-- BEST 뱃지 -->
+                                    <span class="badge">BEST</span>
+    
+                                    <!-- 이미지 -->
+                                    <div class="img-box">
+                                        <img src="image/slide-img-08.png" alt="product">
+                                    </div>
+    
+                                    <!-- 텍스트 영역 -->
+                                    <div class="text-box">
+                                        <p class="title">플라워 가든 퍼퓸바 세트 디퓨저</p>
+    
+                                    <div class="price">
+                                        <span class="original">45,000원</span>
+                                        <span class="sale">38,250원</span>
+                                        <span class="discount">15%</span>
+                                    </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="slide-box item09">
+                                    <!-- BEST 뱃지 -->
+                                    <span class="badge">BEST</span>
+    
+                                    <!-- 이미지 -->
+                                    <div class="img-box">
+                                        <img src="image/slide-img-09.png" alt="product">
+                                    </div>
+    
+                                    <!-- 텍스트 영역 -->
+                                    <div class="text-box">
+                                        <p class="title">세탁세제 70정</p>
+    
+                                    <div class="price">
+                                        <span class="original">29,000원</span>
+                                        <span class="sale">13,900원</span>
+                                        <span class="discount">52%</span>
+                                    </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-scrollbar"></div>
+                    <div class="best-cursor">
+                        <span>DRAG →</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="new-product">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">New product</h2>
+                </div>
+                <a href="#" class="view-all">view all&nbsp;&nbsp;→</a>
+                <div class="swiper newSwiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <div class="card">
+                            <!-- 이미지 -->
+                            <div class="img-box">
+                                <img src="image/card-img-01.png" alt="product">
+                            </div>
+    
+                            <!-- 텍스트 영역 -->
+                            <div class="text-box">
+                                <p class="title">퍼퓸바 장미 선물 세트</p>
+                                <div class="price">
+                                    <span class="original">22,000원</span>
+                                    <span class="sale">18,700원</span>
+                                    <span class="discount">15%</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="card">
+                            <!-- 이미지 -->
+                            <div class="img-box">
+                                <img src="image/card-img-02.png" alt="product">
+                            </div>
+    
+                            <!-- 텍스트 영역 -->
+                            <div class="text-box">
+                                <p class="title">다래 팩 클렌저 100ml</p>
+                                <div class="price">
+                                    <span class="sale">12,500원</span>
+                                </div>
+                            </div>
+                            
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="card">
+                            <!-- 이미지 -->
+                            <div class="img-box">
+                                <img src="image/card-img-03.png" alt="product">
+                            </div>
+    
+                            <!-- 텍스트 영역 -->
+                            <div class="text-box">
+                                <p class="title">퍼퓸 핸드크림 튤립 (주름 개선·미백 2중 기능성)</p>
+                                <div class="price">
+                                    <span class="sale">12,500원</span>
+                                </div>
+                            </div>
+                            
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="card">
+                            <!-- 이미지 -->
+                            <div class="img-box">
+                                <img src="image/card-img-04.png" alt="product">
+                            </div>
+    
+                            <!-- 텍스트 영역 -->
+                            <div class="text-box">
+                                <p class="title">캑터스 올인원 퍼퓸바 세트</p>
+                                <div class="price">
+                                    <span class="original">22,000원</span>
+                                    <span class="sale">18,700원</span>
+                                    <span class="discount">15%</span>
+                                </div>
+                            </div>
+                            
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="card">
+                            <!-- 이미지 -->
+                            <div class="img-box">
+                                <img src="image/card-img-05.png" alt="product">
+                            </div>
+    
+                            <!-- 텍스트 영역 -->
+                            <div class="text-box">
+                                <p class="title">[부적 증정]액막이 퍼퓸바 수호 호랑이</p>
+                                <div class="price">
+                                    <span class="original">26,000원</span>
+                                    <span class="sale">22,100원</span>
+                                    <span class="discount">15%</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="card">
+                            <!-- 이미지 -->
+                            <div class="img-box">
+                                <img src="image/card-img-06.png" alt="product">
+                            </div>
+    
+                            <!-- 텍스트 영역 -->
+                            <div class="text-box">
+                                <p class="title">다래 선 앰플 더블 기획 세트(50ml+50ml)</p>
+                                <div class="price">
+                                    <span class="original">64,000원</span>
+                                    <span class="sale">51,200원</span>
+                                    <span class="discount">20%</span>
+                                </div>
+                            </div>
+                            
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="card">
+                            <!-- 이미지 -->
+                            <div class="img-box">
+                                <img src="image/card-img-07.png" alt="product">
+                            </div>
+    
+                            <!-- 텍스트 영역 -->
+                            <div class="text-box">
+                                <p class="title">수수 팩 클렌저</p>
+                            </div>
+                            <div class="price">
+                                <span class="original">32,000원</span>
+                                <span class="sale">27,200원</span>
+                                <span class="discount">15%</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="card">
+                            <!-- 이미지 -->
+                            <div class="img-box">
+                                <img src="image/card-img-08.png" alt="product">
+                            </div>
+    
+                            <!-- 텍스트 영역 -->
+                            <div class="text-box">
+                                <p class="title">핸드크림 미니 3종 세트 (튤립 · 허브우드 · 무향)</p>
+                                <div class="price">
+                                    <span class="original">32,000원</span>
+                                    <span class="sale">27,200원</span>
+                                    <span class="discount">15%</span>
+                                </div>
+                            </div>
+                            
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-pagination"></div>
+                <div class="progress-line"></div>
+                <div class="bg-circle"></div>
+                <div class="scroll-wrap">
+                    <span>scroll down</span>
+                    <img src="image/icon-scroll-mouse.svg" alt="mouse icon">
+                </div>
+                </div>
+                </div>
+            </div>
+            </section>
+
+        <section class="our-wrap">
+                <div class="story-wrap">
+                    <div class="story-box">
+                        <img src="image/story-img.png" alt="">
+                        <div class="text">
+                            <span>Our Story</span>
+                            <p>동구밭 스토리</p>
+                        </div>
+                    </div>
+
+                    <div class="impact-box">
+                        <img src="image/impact-img.png" alt="">
+                        <div class="text">
+                            <span>Our Impact</span>
+                            <p>긍정의 동구밭</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="brand-video">
+                <div class="video-box">
+                    <iframe 
+                        src="https://www.youtube.com/embed/LvE0CcO7NeY?autoplay=1&mute=1&loop=1"
+                        frameborder="0"
+                        allow="autoplay; encrypted-media"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+        </section>
+        
+    </main>
+
+    
+
+
+<footer class="footer">
+    <div class="footer-inner">
+        <div class="footer-top">
+            <div class="footer-left">
+                <p class="company">
+                    (주) 동구밭 <span>ㅣ&nbsp;대표이사&nbsp;&nbsp;노순호, 박상재</span>
+                </p>
+
+                <dl class="footer-info">
+                    <div>
+                        <dt>주소</dt>
+                        <dd>경기 하남시 미사강변서로 25 미사 테스타타워 지식산업센터 지하3층<br>
+                            (FB329호, FB330호, FB331호, FB332호)</dd>
+                    </div>
+                    <div>
+                        <dt>이메일</dt>
+                        <dd>cs@donggubat.com</dd>
+                    </div>
+                </dl>
+
+                <p class="business">
+                    사업자등록번호&nbsp;&nbsp;<span class="value">114-87-23152</span>&nbsp;&nbsp;<span>ㅣ</span>&nbsp;&nbsp;통신판매업신고&nbsp;&nbsp;<span class="value">제2022-경기하남-0453호</span>
+                    &nbsp;&nbsp;<span>ㅣ</span>&nbsp;&nbsp;개인정보보호 책임자&nbsp;&nbsp;<span class="value">박상재</span>
+                </p>
+            </div>
+
+            <div class="footer-right">
+                <nav class="footer-link">
+                    <a href="#">이용약관&nbsp;&nbsp;<span>ㅣ</span></a>
+                    <a href="#">개인정보처리방침&nbsp;&nbsp;<span>ㅣ</span></a>
+                    <a href="#">이용안내&nbsp;&nbsp;<span>ㅣ</span></a>
+                    <a href="#">제휴&문의</a>
+                </nav>
+
+                <div class="cs">
+                    <strong>고객 센터&nbsp;&nbsp;070.4282.9626</strong>
+                    <p>운영시간&nbsp;&nbsp;|&nbsp;&nbsp;월~금&nbsp;&nbsp;(주말 및 공휴일 휴무)&nbsp;&nbsp;AM 10:00 - PM 16:00</p>
+                    <p>점심시간&nbsp;&nbsp;|&nbsp;&nbsp;(PM) 12:30 - 13:30</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <h2 class="footer-logo">
+                <img class="footer-reset"  src="image/footer-logo.png" alt="logo">
+                <img class="footer-logo-1440" src="image/footer-logo-1440.png" alt="logo">
+                <img class="footer-logo-768" src="image/footer-logo-768.png" alt="logo">
+            </h2>
+
+            <div class="footer-slogan">
+                <div class="sns">
+                    <a href="#">
+                        <img src="image/icon-instagram.svg" alt="sns icon">
+                    </a>
+                    <a href="#">
+                        <img src="image/icon-twitter.svg" alt="sns icon">
+                    </a>
+                    <a href="#">
+                        <img src="image/icon-youtube.svg" alt="sns icon">
+                    </a>
+                </div>
+                <p>다름이 연결되는 지속 가능한 일상</p>
+            </div>
+        </div>
+    </div>
+</footer>
+
+    
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+
+    <!-- js 불러오기 -->
+    <script src="js/script.js" defer></script>
+</body>
+</html>
