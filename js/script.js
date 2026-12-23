@@ -158,3 +158,21 @@ const newSwiper = new Swiper(".newSwiper", {
     },
   },
 });
+
+// 비디오 사이즈 재설정
+const video = document.querySelector('.brand-video iframe');
+
+let resizeTimer;
+let lastWidth = window.innerWidth;
+
+window.addEventListener('resize', () => {
+    if (window.innerWidth === lastWidth) return;
+
+    lastWidth = window.innerWidth;
+
+    clearTimeout(resizeTimer);
+
+    resizeTimer = setTimeout(() => {
+        video.src = video.src;
+    }, 400);
+});

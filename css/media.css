@@ -152,6 +152,10 @@
         margin-left: auto;
     }
 
+    .nav-right a {
+    display: none;
+  }
+
     /* 햄버거 표시 */
     .mobile-menu-toggle{
         display: flex;
@@ -235,6 +239,25 @@
         justify-content: center;
         border: none;
         background: none;
+    }
+
+    .main-banner,
+    .mainSwiper {
+      height: auto;
+    }
+
+    .mainSwiper .swiper-slide .pc-img {
+        display: none;
+    }
+
+    .mainSwiper .swiper-slide .mb-img {
+        display: block;
+        width: 100%;
+        height: auto;
+    }
+
+    .swiper-custom-pagination {
+      bottom: 60px !important;
     }
 
 

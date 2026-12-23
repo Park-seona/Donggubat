@@ -323,7 +323,7 @@ header .mobile > img {
   display: flex;
   align-items: center;
   justify-content: center;
-  background: #bfeef1;
+  /* background: #bfeef1; */
 }
 
 .mainSwiper .swiper-slide img{
@@ -331,6 +331,16 @@ header .mobile > img {
   height: 100%;
   object-fit: cover;
 }
+
+/* PC 기본 상태 */
+.mainSwiper .swiper-slide .pc-img {
+    display: block;
+}
+
+.mainSwiper .swiper-slide .mb-img {
+    display: none;
+}
+
 
 
 /* ====== Best Seller ====== */
@@ -560,19 +570,15 @@ header .mobile > img {
 
 /* ====== Brand video ====== */
 .brand-video {
-  width: 100%;
-  height: 100vh;
+    width: 100%;
+    max-width: 1920px;
+    margin: 0 auto;
 }
 
-.video-box {
-  position: relative;
-  width: 100%;
-  height: 100%;
-}
-
-.video-box iframe {
-  width: 100%;
-  height: 100%;
+.brand-video img {
+    display: block;
+    width: 100%;
+    height: auto;
 }
 
 .video-box .text {
